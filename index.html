@@ -194,7 +194,7 @@
             const now = new Date();
             const midnight = new Date();
             midnight.setHours(24, 0, 0, 0); 
-            const diff = 0;
+            const diff = midnight - now;
 
             if (diff <= 0) {
                 document.getElementById('wait-msg').style.display = 'none';
